@@ -1,4 +1,5 @@
 Hello from feature3!
 Changes from feature1!
 Changes from feature2!
+Final changes from feature3.
 
